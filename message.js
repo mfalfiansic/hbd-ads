@@ -26,12 +26,12 @@ document.addEventListener("DOMContentLoaded", function () {
       "Mungkin ini bukan kado spesial\nKarna biasanya yang spesial telornya dua ✌\nDoa aja gapapa kan?",
     ],
     [
-      "Semoga panjang umur, sehat selalu, dan\nsemoga yang disemogakan tersemogakan 👍\nKalo lo ngerasa capek atau feeling lonely...",
+      "Semoga panjang umur, sehat selalu, dan\nsemoga bisa jadi lebih tinggi 👍\nKalo lo ngerasa capek atau feeling lonely...",
     ],
     [
       "Kata Perunggu 'Panggil aku kapanpun kutemani,\nPastikan riuh akhiri malammu lagi'",
     ],
-    ["Sekali lagi, selamat ulang tahun Atika Dwi Septianti\nKalo bingung nanti nikah sama siapa, sama gua aja wkwkwk\nJangan lupa bahagia. 🎂"],
+    ["Sekali lagi, selamat ulang tahun Atika\nKalo bingung nanti nikah sama siapa, sama gua aja wkwkwk\nJangan lupa bahagia. 🎂"],
   ];
 
   playSong("music/Pastikan_Riuh_Akhiri_Malammu.mp3");
